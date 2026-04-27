@@ -1,0 +1,9 @@
+node_modules
+package-lock.json
+.DS_Store
+.npmignore
+
+/dist
+
+/android/DetonatorWebRTC/build/
+/ios/DetonatorWebRTC/.swiftpm/

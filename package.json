@@ -1,0 +1,36 @@
+{
+  "name": "@detonator/webrtc",
+  "version": "1.0.0",
+  "description": "WebRTC module for Detonator.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iconshot/detonator-webrtc.git"
+  },
+  "type": "module",
+  "main": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "scripts": {
+    "remove-dist": "rm -rf dist",
+    "bundle-dist": "npm run remove-dist && tsc",
+    "build": "npm run bundle-dist",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "detonator",
+    "untrue",
+    "webrtc",
+    "real-time communication"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "detonator": "^1.11.3",
+    "untrue": "^5.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "everemitter": "^1.4.1",
+    "uuid": "^13.0.0"
+  }
+}
